@@ -4,4 +4,4 @@ The NetPyNE site can be found [here](netpyne.org)
 
 ## Meetings
 
-Meetings occur every two months. The notes can be found in the right sidebar.
+Meetings occur every two months. The notes are linked in the right sidebar.
