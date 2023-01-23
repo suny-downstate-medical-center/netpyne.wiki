@@ -1,4 +1,4 @@
-# NetPyNE Meeting MM/DD/YYYY (3 - 4 PM EST)
+# NetPyNE Meeting 04/20/2023 (3 - 4 PM EST)
 
 NetPyNE public meetings are held every 8 weeks, on the 3rd Thursday of each month.
 
