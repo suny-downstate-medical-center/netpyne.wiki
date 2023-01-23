@@ -1,5 +1,5 @@
 <details>
-<summary>2023</summary>
+<summary>2023 Meetings</summary>
 
 + [Jun 2023]()
 + [Apr 2023]()
