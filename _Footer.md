@@ -1,1 +1,1 @@
-[NetPyNE](netpyne.org)
+[NetPyNE](netpyne.org) home page
