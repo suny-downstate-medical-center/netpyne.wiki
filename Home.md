@@ -1,6 +1,6 @@
 ## Welcome to the NetPyNE GitHub Wiki.
 
-We would like to invite you to the upcoming NetPyNE bimonthly online meeting, this Thursday February 16 at 3 - 4pm ET via Zoom: http://zoom.us/my/salvadordb
+We would like to invite you to the upcoming [NetPyNE](netpyne.org) bimonthly online meeting, this Thursday February 16 at 3 - 4pm ET via Zoom: http://zoom.us/my/salvadordb
 
 At the meeting you will be able to:
 
@@ -17,7 +17,6 @@ Best regards,
 
 The NetPyNE developers team
 
-The NetPyNE site can be found [here](netpyne.org).
 
 ## Meetings
 
