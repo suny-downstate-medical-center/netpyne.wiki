@@ -1,6 +1,10 @@
-# NetPyNE Meeting 05/25/2023 (3 - 4 PM EST)
+# NetPyNE Meeting 04/16/2023 (3 - 4 PM EST)
 
-NetPyNE public meetings are held every 8 weeks.
+MEETING WAS CANCELLED DUE TO EASTER HOLIDAY!
+
+-----
+
+NetPyNE public meetings are held every 2 months (on the 3rd Thursday of that month).
 
 Please watch our [NetPyNE mailing list](https://groups.google.com/g/netpyne-mailing) for an updated link.
 
