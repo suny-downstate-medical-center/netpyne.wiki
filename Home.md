@@ -1,6 +1,8 @@
 ## Welcome to the NetPyNE GitHub Wiki.
 
-We would like to invite you to the upcoming [NetPyNE](netpyne.org) bimonthly online meeting, this Thursday February 16 at 3 - 4pm ET via Zoom: http://zoom.us/my/salvadordb
+We would like to invite you to the[NetPyNE](netpyne.org) bimonthly online meetings (the 3rd Thursday every 2 months) at 3 - 4pm ET via Zoom: http://zoom.us/my/salvadordb
+
+A specific link to information on each meetings can be found [here](https://github.com/suny-downstate-medical-center/netpyne/wiki/Meetings) and in the right sidebar.
 
 At the meeting you will be able to:
 
@@ -17,7 +19,3 @@ Best regards,
 
 The NetPyNE developers team
 
-
-## Meetings
-
-Meetings occur every two months. A specific link to information on each meetings can be found [here](https://github.com/suny-downstate-medical-center/netpyne/wiki/Meetings) and in the right sidebar.
