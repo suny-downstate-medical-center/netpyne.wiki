@@ -1,6 +1,6 @@
 # NetPyNE Meeting 08/17/2023 (4 ‐ 5 PM EST)
 
-NetPyNE public meetings are held every 2 months, on the 3rd Thursday of the month.
+NetPyNE public meetings are held every 2 months, on the 3rd Thursday of the month, via Zoom: https://zoom.us/my/salvadordb
 
 At the meeting you will be able to:
 * Learn about the latest features in NetPyNE and request new features
