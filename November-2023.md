@@ -9,4 +9,4 @@ At the meeting you will be able to:
 * Hear about past and upcoming courses and workshops
 * Become a NetPyNE developer/contributor
 
-[Link to Meeting Presentation](https://docs.google.com/presentation/d/12PBk8rxnibs-FxHMFiGxecjTLbrl5O1hROgVBO9Y--I/edit?usp=sharing)
+[Link to Meeting Presentation](https://docs.google.com/presentation/d/1tHXgCRLRs02EMVIACS5TgCYqxCixywrKdTJfd5XzToc/edit?usp=sharing)
