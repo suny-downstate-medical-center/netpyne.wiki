@@ -7,6 +7,6 @@
 + [June 2023](https://github.com/suny-downstate-medical-center/netpyne/wiki/June-2023)
 + [August 2023](https://github.com/suny-downstate-medical-center/netpyne/wiki/August-2023)
 + [October 2023](https://github.com/suny-downstate-medical-center/netpyne/wiki/October-2023)
-+ [November 2023](https://github.com/suny-downstate-medical-center/netpyne/wiki/November-2023)
++ [November 2023](https://github.com/suny-downstate-medical-center/netpyne/wiki/December-2023)
 
 </details>
