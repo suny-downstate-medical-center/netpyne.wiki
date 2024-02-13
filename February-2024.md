@@ -1,0 +1,12 @@
+# NetPyNE Meeting 02/15/2024 (3 ‐ 4 PM EST)
+
+NetPyNE public meetings are held every 2 months, on the 3rd Thursday of the month, via Zoom: https://zoom.us/my/salvadordb
+
+At the meeting you will be able to:
+* Learn about the latest features in NetPyNE and request new features
+* Discuss your own model and learn about other new models
+* Share your issues/problems and learn how to fix them
+* Hear about past and upcoming courses and workshops
+* Become a NetPyNE developer/contributor
+
+[Link to Meeting Presentation](https://docs.google.com/presentation/d/1L1Sbb2o8ORQcmMIvDQMLuRH3wbM3hd59E5Q8HiAWs24/edit?usp=sharing)
