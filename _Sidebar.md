@@ -1,6 +1,6 @@
 [Home](https://github.com/suny-downstate-medical-center/netpyne/wiki)
 <details>
-2023 Meetings
+<summary>2023 Meetings
 
 + [Feb 2023](https://github.com/suny-downstate-medical-center/netpyne/wiki/February-2023)
 + [Apr 2023](https://github.com/suny-downstate-medical-center/netpyne/wiki/April-2023)
