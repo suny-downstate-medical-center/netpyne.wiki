@@ -12,6 +12,6 @@
 <summary>2024 Meetings
 
 + [Feb 2024](https://github.com/suny-downstate-medical-center/netpyne/wiki/February-2024)
-+ [April 2024](https://github.com/suny-downstate-medical-center/netpyne/wiki/April-2024)
++ [Apr 2024](https://github.com/suny-downstate-medical-center/netpyne/wiki/April-2024)
 
 </details>
